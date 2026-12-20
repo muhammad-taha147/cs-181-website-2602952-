@@ -1,0 +1,230 @@
+/* ============================================
+   1. Color Variables (Light & Dark Mode)
+   ============================================ */
+:root {
+    --bg-color: #f4f6f8;
+    --surface-color: #ffffff;
+    --text-color: #1f2937;
+    --muted-text: #4b5563;
+    --accent-color: #2563eb;
+    --accent-hover: #1d4ed8;
+    --border-color: #d1d5db;
+    --error-color: #dc2626;
+    --success-color: #16a34a;
+}
+
+body.dark-mode {
+    --bg-color: #111827;
+    --surface-color: #1f2937;
+    --text-color: #f3f4f6;
+    --muted-text: #9ca3af;
+    --accent-color: #60a5fa;
+    --accent-hover: #3b82f6;
+    --border-color: #374151;
+}
+
+/* ============================================
+   2. Global Reset & Base Styles
+   ============================================ */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    margin: 0 0 1rem 1.5rem;
+}
+
+li {
+    margin-bottom: 0.4rem;
+}
+
+/* ============================================
+   3. Header & Navigation (Flexbox)
+   ============================================ */
+header {
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.logo:hover {
+    text-decoration: none;
+    color: var(--accent-color);
+}
+
+#menu-toggle {
+    display: none;
+    padding: 0.4rem 0.75rem;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+#main-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+#main-nav a {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+#main-nav a:hover {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+#theme-toggle {
+    padding: 0.4rem 0.85rem;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+#theme-toggle:hover {
+    background-color: var(--accent-hover);
+}
+
+/* ============================================
+   4. Hero & Buttons (index.html)
+   ============================================ */
+.hero {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto 1.5rem auto;
+    color: var(--muted-text);
+    font-size: 1.1rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.65rem 1.35rem;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--accent-hover);
+    text-decoration: none;
+}
+
+/* ============================================
+   5. Comparison Table (about.html)
+   ============================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+th, td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover
