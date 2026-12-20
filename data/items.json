@@ -4,6 +4,7 @@
     "title": "AI Chat Assistants",
     "category": "tech",
     "year": 2026,
+    "image": "images/ai-chat.jpg",
     "description": "Conversational AI tools built into phones, laptops, and browsers that helped people write, code, and search."
   },
   {
@@ -11,20 +12,16 @@
     "title": "Wireless Earbuds",
     "category": "tech",
     "year": 2026,
+    "image": "images/earbuds.jpg",
     "description": "Tiny noise-canceling earbuds worn everywhere from buses to gyms, making tangled wired headphones a rare sight."
   },
-  {
-    "id": 3,
-    "title": "Short-Form Vertical Video",
-    "category": "apps",
-    "year": 2026,
-    "description": "Endless 15-to-60-second video feeds powered by algorithms that completely reshaped music, news, and attention spans."
-  },
+  
   {
     "id": 4,
     "title": "Voice Notes",
     "category": "apps",
     "year": 2026,
+    "image": "images/voice-notes.jpg",
     "description": "Instead of typing long texts or making phone calls, people sent mini-podcasts to friends at 1.5x or 2x playback speed."
   },
   {
@@ -32,6 +29,7 @@
     "title": "Aura / Cooked",
     "category": "slang",
     "year": 2026,
+    "image": "images/slang.jpg",
     "description": "Everyday internet slang used to measure someone's coolness ('aura') or declare that a situation is doomed ('cooked')."
   },
   {
@@ -39,6 +37,7 @@
     "title": "Doomscrolling",
     "category": "slang",
     "year": 2026,
+    "image": "images/doomscrolling.jpg",
     "description": "The habit of endlessly swiping through bad news or social feeds late at night when you meant to go to sleep."
   },
   {
@@ -46,6 +45,7 @@
     "title": "Reaction Emojis & Memes",
     "category": "culture",
     "year": 2026,
+    "image": "images/emojis.jpg",
     "description": "Using a single skull emoji or meme image to reply instead of writing a full sentence."
   },
   {
@@ -53,6 +53,7 @@
     "title": "Remote & Hybrid Study",
     "category": "culture",
     "year": 2026,
+    "image": "images/remote-study.jpg",
     "description": "Attending lectures on a laptop from a bedroom, submitting PDFs online, and collaborating in cloud workspaces."
   }
 ]
