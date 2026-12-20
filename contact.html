@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Time Capsule|Contribute</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<header>
+<body>
+    <div class="header-inner">
+        <a href="index.html" class="logo">2026 Archive</a>
+        <button id="menu-toggle" type="button" aria-label="Toggle Navigation">Menu</button>
+        <nav id="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Archive</a>
+        <a href="contact.html">Contribute</a>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+        </nav>
+    </div>
+    </header>
+    <main>
+        <section>
+            <h1>Contribute to the 2026 Archive</h1>
+            <p>Submit an everyday item, slang term, app, or cultural moment from 2026 that you think someone in 2056 should remember.</p>
+        </section>
+
+        <section>
+            <form id="contribute-form" novalidate>
+                <div class="form-group">
+                    <label for="contributor-name">Your Name</label>
+                    <input type="text" id="contributor-name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contributor-email">Email Address</label>
+                    <input type="email" id="contributor-email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-title">Item Title</label>
+                    <input type="text" id="item-title" name="title" placeholder="e.g., Wireless Earbuds" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-category">Category</label>
+                    <select id="item-category" name="category" required>
+                        <option value="">-- Choose a category --</option>
+                        <option value="tech">Everyday Tech</option>
+                        <option value="slang">Slang</option>
+                        <option value="apps">Apps</option>
+                        <option value="culture">Culture</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-description">Why does it matter in 2056?</label>
+                    <textarea id="item-description" name="description" rows="4" placeholder="Describe what this was and why it defined 2026..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit Suggestion</button>
+            </form>
+            <p id="form-feedback" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+       <p>&scopy; <span id="year">2026</span>2026 Time Capsule Archive</p>
+    </footer>
+    
+</body>
+</html>
