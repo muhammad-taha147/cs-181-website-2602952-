@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Time Capsule|Archive</title>
+    <link rel="stelsheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo">2026 Archive</a>
+            <button id="menu-toggle" type="button" aria-label="Toggle navigation">Menu</button>
+            <nav id="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Archive</a>
+                <a href="contact.html">Contribute</a>
+                <button id="theme-toggle" type="button">Dark Mode</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h1>The 2026 Archive</h1>
+            <p>Browse everyday tech, slang, apps, and culture from 2026. Search by keyword or filter by category below.</p>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="search-input" placeholder="Search items..." aria-label="Search archive items">
+            <select id="category-filter" aria-label="Filter by category">
+                <option value="all">All Categories</option>
+                <option value="tech">Everyday Tech</option>
+                <option value="slang">Slang</option>
+                <option value="apps">Apps</option>
+                <option value="culture">Culture</option>
+            </select>
+        </section>
+
+        <section id="gallery-grid" class="gallery-grid">
+            <p>Loading archive items...</p>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; <span id="year">2026</span>2026 Time Capsule Archive</p>
+    </footer>
+    
+</body>
+</html>
